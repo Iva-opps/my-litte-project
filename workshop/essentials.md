@@ -39,7 +39,7 @@ Basic equipment for my handmade electronics workshop.
   - Model: YT-82468
   - Purpose: Protects the workspace during soldering and electronics assembly. Keeps small components and screws organized.
   - Price: approx. 24.61 PLN
-  - Link: [YATO YT-82468 - KAMAMI](https://kamami.pl/)
+  - Link: [YATO YT-82468 - KAWAMI](https://kamami.pl/silikonowe-maty-do-lutowania/1186587-mata-silikonowa-do-lutowania-yt-82468-5906083072079.html)
 
 
 ## Budget
