@@ -35,14 +35,20 @@ Basic equipment for my handmade electronics workshop.
 ## Workspace
 
 - [ ] **Silicone Work Mat**
-  - Brand: YATO
-  - Model: YT-82468
-  - Purpose: Protects the workspace during soldering and electronics assembly. Keeps small components and screws organized.
-  - Price: approx. 24.61 PLN
-  - Link: [YATO YT-82468 - KAWAMI](https://kamami.pl/silikonowe-maty-do-lutowania/1186587-mata-silikonowa-do-lutowania-yt-82468-5906083072079.html)
+  - Brand: Xtreme
+  - Model: Silicone Service Mat 45 × 30 cm (Blue)
+  - Purpose: Protects the workspace during electronics assembly and soldering. Helps organize small components and screws.
+  - Price: 34.88 PLN
+  - Link: [Xtreme Silicone Work Mat - Allegro](https://allegro.pl/produkt/mata-serwisowa-silikonowa-xtreme-niebieska-45-cm-x-30-cm-caf41db7-86b1-4d48-8cf6-c4797952aee9?offerId=18880802906)
+
+- [ ] **Toolbox**
+  - Brand: Keter
+  - Model: Technican Box Organizer 48 cm
+  - Purpose: Stores and organizes electronics tools and components. Makes the workshop easy to transport.
+  - Price: 109.00 PLN
+  - Link: [Keter Technican Box - Allegro](https://allegro.pl/oferta/skrzynka-narzedziowa-keter-technican-box-organizer-48cm-19140501572)
 
 
 ## Budget
 
-- Total cost:
-- Remaining budget:
+- Total cost: 384.29 PLN
